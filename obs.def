@@ -1,0 +1,14 @@
+LIBRARY obs.dll
+EXPORTS
+obs_enum_sources
+obs_enum_scenes
+obs_enum_canvases
+obs_canvas_enum_scenes
+obs_source_get_uuid
+obs_source_removed
+obs_source_get_ref
+obs_source_release
+obs_source_get_type
+obs_source_is_group
+obs_source_filter_count
+blog
